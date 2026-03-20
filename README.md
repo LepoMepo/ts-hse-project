@@ -38,3 +38,5 @@ pip install -r requirements.txt
 
 python run_experiment.py
 ```
+
+Версия python, на котором проводился эксперимент 3.11
