@@ -1,0 +1,8 @@
+pandas==2.3.3
+numpy==1.26.4
+statsforecast==1.7.8
+statsmodels==0.14.5
+plotly
+catboost
+matplotlib
+jupyter
