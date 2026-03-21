@@ -8,8 +8,8 @@ RESULTS_DIR = PROJECT_PATH / "results"
 DATASET_NAME = "M4_dataset.csv"
 
 
-SEASONAL_PERIOD = 12
-FREQUENCY = "MS"
-HISTORY = 24
-HORIZON = 12
-MODEL_HORIZONS = [1, 3, 6]
+SEASONAL_PERIOD = 12 # Период  сезонности временных рядов
+FREQUENCY = "MS" # Частота временного ряда
+HISTORY = 36 # История для обучения
+HORIZON = 12 # Используется для шага по расширяющемуся окну во время обучения
+MODEL_HORIZONS = [1, 6, 12, 18] # Горизонты прогнозирования моделей
